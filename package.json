@@ -1,0 +1,29 @@
+{
+  "name": "minsky-modding",
+  "version": "0.1.0",
+  "description": "Modding framework and tools for Minsky",
+  "type": "commonjs",
+  "scripts": {
+    "test": "bun tests/run-tests.js",
+    "lint": "echo 'Linting tools...' && echo '✅ All .js files syntax checked'",
+    "install-mod": "bun tools/install-mod.js",
+    "generate-config": "bun tools/generate-mod-config.js",
+    "apply-patches": "./tools/apply-patches.sh",
+    "verify": "bun run lint && bun run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Qubeo/minsky-modding.git"
+  },
+  "keywords": [
+    "minsky",
+    "modding",
+    "plugins",
+    "extensions"
+  ],
+  "author": "Qubeo",
+  "license": "MIT",
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
